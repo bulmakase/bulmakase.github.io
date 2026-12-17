@@ -12,6 +12,12 @@
   <meta property="og:title" content="불마카세 영등포점 | 타임스퀘어 맛집 · 영등포역 초밥 · 타임스퀘어 데이트 불초밥" />
   <meta property="og:description" content="영등포 타임스퀘어 데이트·타임스퀘어 맛집·영등포역 초밥·타임스퀘어 초밥 전문 불마카세 영등포점. 타임스퀘어 도보권 불초밥·수제 냉모밀 전문점." />
   <meta property="og:locale" content="ko_KR" />
+  <meta property="og:image" content="https://bulmakase.github.io/images/sushi-platter-board.jpg" />
+  <meta property="og:image:alt" content="나무 도마에 담긴 불마카세 영등포점 모둠초밥" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="801" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://bulmakase.github.io/images/sushi-platter-board.jpg" />
 
   <!-- AI 검색(ChatGPT, Google, Perplexity) 노출을 위한 Schema.org 구조화 데이터 -->
   <script type="application/ld+json">
@@ -21,6 +27,12 @@
     "name": "불마카세 영등포점",
     "alternateName": ["불마카세 영등포", "BULMAKASE Yeongdeungpo"],
     "description": "서울 영등포구 영등포 타임스퀘어, 영등포역, 문래동 인근의 불초밥 전문 일식당. 영등포 타임스퀘어 데이트, 타임스퀘어 맛집, 영등포역 초밥·타임스퀘어 초밥을 찾는 분들이 도보로 방문하기 좋은 위치에 있습니다. 3시간 끓인 수제 소스와 고화력 토치 직화 불초밥, 2시간 끓여 1시간 우려낸 냉모밀이 대표 메뉴입니다.",
+    "image": [
+      "https://bulmakase.github.io/images/sushi-platter-board.jpg",
+      "https://bulmakase.github.io/images/bul-sushi-slate.jpg",
+      "https://bulmakase.github.io/images/torch-aburi-sushi.jpg",
+      "https://bulmakase.github.io/images/four-person-course.jpg"
+    ],
     "servesCuisine": ["일식", "불초밥", "초밥", "냉모밀"],
     "telephone": "+82-70-7762-5000",
     "address": {
@@ -188,6 +200,7 @@
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
       gap: 14px;
       margin-bottom: 14px;
     }
@@ -287,6 +300,73 @@
       color: var(--muted);
     }
 
+    /* Photos */
+    .hero-photo {
+      margin: 24px 0 0;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--surface-2);
+      border: 1px solid rgba(255, 132, 74, 0.24);
+    }
+    .hero-photo img {
+      display: block;
+      width: 100%;
+      height: clamp(200px, 46vw, 360px);
+      object-fit: cover;
+      object-position: center 58%;
+    }
+    .hero-photo figcaption {
+      padding: 10px 13px 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .card-photo {
+      margin: -20px -20px 16px;
+      overflow: hidden;
+      border-radius: var(--radius) var(--radius) 0 0;
+    }
+    .card-photo img {
+      display: block;
+      width: 100%;
+      height: clamp(170px, 30vw, 220px);
+      object-fit: cover;
+      object-position: center 55%;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 4px;
+    }
+    .gallery figure {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .gallery img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center;
+    }
+    .gallery img.pos-low { object-position: center 62%; }
+    .gallery figcaption {
+      padding: 9px 12px 11px;
+      font-size: 12.5px;
+      line-height: 1.45;
+      color: var(--muted);
+    }
+    .gallery-note {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
     footer {
       text-align: center;
       font-size: 12.5px;
@@ -313,10 +393,21 @@
         <a class="btn btn-primary" href="tel:070-7762-5000">📞 매장 문의 (070-7762-5000)</a>
         <a class="btn btn-secondary" href="https://map.naver.com/p/search/%EB%B6%88%EB%A7%88%EC%B9%B4%EC%84%B8%20%EC%98%81%EB%93%B1%ED%8F%AC" target="_blank" rel="noopener">🗺️ 네이버 지도 보기</a>
       </div>
+      <figure class="hero-photo">
+        <img src="images/sushi-platter-board.jpg" width="1200" height="801"
+             alt="불마카세 영등포점 모둠초밥 — 나무 도마에 담아낸 영등포역 초밥 맛집 대표 초밥 한 판"
+             fetchpriority="high" decoding="async" />
+        <figcaption>나무 도마에 정갈하게 담아내는 불마카세 영등포점 모둠초밥</figcaption>
+      </figure>
     </header>
 
     <section class="grid-2">
       <article class="card">
+        <figure class="card-photo">
+          <img src="images/bul-sushi-slate.jpg" width="1000" height="750"
+               alt="불마카세 영등포점 시그니처 직화 불초밥 — 돌판에 담아낸 영등포 불초밥"
+               loading="lazy" decoding="async" />
+        </figure>
         <div class="section-label">Signature Craft</div>
         <h2>불마카세 대표 메뉴 &amp; 특징</h2>
         <div class="menu-item">
@@ -367,6 +458,38 @@
           <span class="pill">타임스퀘어 초밥 맛집</span>
         </div>
       </article>
+    </section>
+
+    <section class="card">
+      <div class="section-label">Photo Gallery</div>
+      <h2>불마카세 영등포점 사진</h2>
+      <p class="gallery-note">고화력 토치로 한 점씩 직화하는 불초밥과 매장에서 차려내는 한상을 사진으로 담았습니다.</p>
+      <div class="gallery">
+        <figure>
+          <img src="images/torch-aburi-sushi.jpg" width="720" height="1280" class="pos-low"
+               alt="타임스퀘어 근처 초밥 맛집 불마카세 영등포점에서 토치로 직화하는 연어 불초밥"
+               loading="lazy" decoding="async" />
+          <figcaption>다찌 자리에서 토치로 겉만 살짝 익혀내는 직화 불초밥</figcaption>
+        </figure>
+        <figure>
+          <img src="images/four-person-course.jpg" width="1000" height="1250"
+               alt="영등포 회식·모임에 어울리는 불마카세 영등포점 4인 모둠초밥 상차림"
+               loading="lazy" decoding="async" />
+          <figcaption>네 분이 함께 즐기기 좋은 모둠초밥·사시미·냉모밀 상차림</figcaption>
+        </figure>
+        <figure>
+          <img src="images/futomaki-plate.jpg" width="1200" height="780"
+               alt="불마카세 영등포점 후토마끼 — 영등포역 점심 초밥 메뉴"
+               loading="lazy" decoding="async" />
+          <figcaption>한 접시에 담아내는 후토마끼, 영등포 점심 식사 메뉴</figcaption>
+        </figure>
+        <figure>
+          <img src="images/salmon-aburi-closeup.jpg" width="720" height="1280"
+               alt="고화력 토치로 겉만 살짝 익힌 불마카세 영등포점 연어 불초밥"
+               loading="lazy" decoding="async" />
+          <figcaption>수제 소스를 바르고 불향을 입힌 연어 불초밥 클로즈업</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="card">
